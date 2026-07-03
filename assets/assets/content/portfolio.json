@@ -291,6 +291,34 @@
           "url": "https://kaddumi.itch.io/chicken-attack"
         }
       ]
+    },
+    {
+      "id": "match-it",
+      "title": "Match it",
+      "description": "",
+      "type": "Game",
+      "role": "Backend Developer",
+      "tech": [],
+      "award": "",
+      "highlights": [],
+      "mediaUrls": [
+        "assets/media/match-it_MatchIt_1.png",
+        "assets/media/match-it_MatchIt_2.png",
+        "assets/media/match-it_MatchIt_3.png",
+        "assets/media/match-it_MatchIt_4.png",
+        "assets/media/match-it_MatchIt_5.png",
+        "assets/media/match-it_MatchIt_6.png"
+      ],
+      "availability": [
+        {
+          "store": "google_play",
+          "url": ""
+        },
+        {
+          "store": "app_store",
+          "url": ""
+        }
+      ]
     }
   ],
   "skills": [
