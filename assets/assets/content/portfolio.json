@@ -1,0 +1,438 @@
+{
+  "projects": [
+    {
+      "id": "aramco-kt",
+      "title": "Aramco KT",
+      "description": "Enterprise Knowledge Transfer Simulation",
+      "type": "Simulation",
+      "role": "Developer & Architect",
+      "tech": [
+        "Unity",
+        "C#",
+        "WebGL"
+      ],
+      "highlights": [
+        "Engineered a browser-targeted 3D interactive knowledge transfer simulation using Unity and C#.",
+        "Overcame severe browser performance constraints by executing rigorous 3D optimization techniques balancing high-fidelity exploration with strict memory limits to ensure smooth WebGL rendering.",
+        "Architected the underlying codebase in strict adherence to Clean Architecture and SOLID principles, guaranteeing long-term maintainability and scalability for Aramco's enterprise infrastructure."
+      ],
+      "mediaUrls": [
+        "assets/media/aramco-kt_Aramco-KT-Game_002.png",
+        "assets/media/aramco-kt_Aramco-KT-Game_001.png",
+        "assets/media/aramco-kt_Aramco-KT-Game_003.png",
+        "assets/media/aramco-kt_Aramco-KT-Game_004.png"
+      ],
+      "availability": []
+    },
+    {
+      "id": "slash-or-pass",
+      "title": "Slash or Pass",
+      "description": "Competitive Multiplayer Game",
+      "type": "Game",
+      "role": "Game Developer",
+      "tech": [
+        "Unity",
+        "Netcode (NGO)",
+        "Multiplayer"
+      ],
+      "highlights": [
+        "Developing a high-stakes 1v1 competitive precision-slicing mobile game featuring multiple game modes.",
+        "Implementing real-time multiplayer synchronization and deterministic networking logic using Unity Netcode for GameObjects (NGO)."
+      ],
+      "mediaUrls": [
+        "assets/media/slash-or-pass_SlashOrPass_8.png",
+        "assets/media/slash-or-pass_SlashOrPass_1.png",
+        "assets/media/slash-or-pass_SlashOrPass_2.png",
+        "assets/media/slash-or-pass_SlashOrPass_3.png",
+        "assets/media/slash-or-pass_SlashOrPass_4.png",
+        "assets/media/slash-or-pass_SlashOrPass_5.png",
+        "assets/media/slash-or-pass_SlashOrPass_6.png",
+        "assets/media/slash-or-pass_SlashOrPass_7.png"
+      ],
+      "availability": []
+    },
+    {
+      "id": "siege",
+      "title": "Siege: Tower Defense",
+      "description": "Strategy Game",
+      "type": "Game",
+      "role": "Producer & Game Designer",
+      "tech": [
+        "Unity",
+        "Game Design",
+        "Localization"
+      ],
+      "highlights": [
+        "Designed and produced a real-time strategy game featuring dynamic grid-based combat and resource management mechanics, deeply localized for the MENA region.",
+        "Balanced complex card-deck selection systems with base-building progression to maximize player retention and demographic engagement.",
+        "Designed Game Concept, GDD, Economy."
+      ],
+      "mediaUrls": [
+        "assets/media/siege_Siege_1.png",
+        "assets/media/siege_Siege_2.png",
+        "assets/media/siege_Siege_3.png",
+        "assets/media/siege_Siege_4.png",
+        "assets/media/siege_Siege_5.png",
+        "assets/media/siege_Siege_6.png"
+      ],
+      "availability": [
+        {
+          "store": "app_store",
+          "url": "https://apps.apple.com/us/app/siege-tower-defense-game/id6760399099"
+        },
+        {
+          "store": "google_play",
+          "url": "https://play.google.com/store/apps/details?id=com.dimensionsgamestudio.FajjahTowerDefense"
+        }
+      ]
+    },
+    {
+      "id": "khalf-al-abwab",
+      "title": "Khalf Al-Abwab",
+      "description": "Hackathon Winning Project",
+      "type": "Game",
+      "role": "Developer",
+      "tech": [
+        "Unity",
+        "C#"
+      ],
+      "award": "Hackathon Winner",
+      "highlights": [
+        "Won the Integrity and Anti-Corruption Hackathon by JIACC by developing a specialized educational point-and-click puzzle game.",
+        "Translated complex real-world legal and ethical concepts into engaging, accessible game mechanics to raise awareness for national integrity standards."
+      ],
+      "mediaUrls": [
+        "assets/media/khalf-al-abwab_1.png",
+        "assets/media/khalf-al-abwab_2.png",
+        "assets/media/khalf-al-abwab_Game_icon.png",
+        "assets/media/khalf-al-abwab_image_1.png",
+        "assets/media/khalf-al-abwab_image_3.png",
+        "assets/media/khalf-al-abwab_Screenshot_2024-03-07_102447.png"
+      ],
+      "availability": []
+    },
+    {
+      "id": "wood-reaper",
+      "title": "Wood Reaper",
+      "description": "Chop, sell, upgrade! Satisfying gameplay, stunning visuals!",
+      "type": "Game",
+      "role": "Solo Developer & Producer",
+      "tech": [
+        "Unity",
+        "C#"
+      ],
+      "award": "KAFD Funded",
+      "highlights": [
+        "Successfully secured 5,000 JD in funding to support full-cycle development and release.",
+        "Achieved 2500+ Downloads.",
+        "Integrated stylized visuals, animations, and immersive audio feedback while applying performance optimization techniques for smooth mobile gameplay.",
+        "Programmed the complete game from scratch, implementing responsive vehicle controls, dynamic tree-felling mechanics, and an optimized hyper-casual core loop."
+      ],
+      "mediaUrls": [
+        "https://youtu.be/ASLxrK8GbLo",
+        "assets/media/new-project-7_WoodReaper_2.png",
+        "assets/media/new-project-7_WoodReaper_4.png",
+        "assets/media/new-project-7_WoodReaper_3.png",
+        "assets/media/new-project-7_WoodReaper_5.png",
+        "assets/media/new-project-7_WoodReaper_7.png",
+        "assets/media/new-project-7_WoodReaper_9.webp",
+        "assets/media/new-project-7_WoodReaper_10.webp"
+      ],
+      "availability": [
+        {
+          "store": "google_play",
+          "url": "https://play.google.com/store/apps/details?id=com.WeAstrals.WoodReaper"
+        }
+      ]
+    },
+    {
+      "id": "collect-the-fare",
+      "title": "Collect the Fare",
+      "description": "An endless lane-runner set in bustling Egypt where players drive a local microbus, dodging chaotic traffic while managing dynamic passenger pick-ups and drop-offs to maximize daily fares.",
+      "type": "Game",
+      "role": "Producer & Lead Developer",
+      "tech": [
+        "Unity",
+        "C#",
+        "Backend"
+      ],
+      "highlights": [
+        "Designed the core mechanics from the ground up, balancing the high-speed 4-lane obstacle evasion with the unique passenger loading system and dynamic difficulty scaling.",
+        "Developed a fast-paced, 4-lane swiping system that challenges players to balance high-speed obstacle evasion with precision passenger loading.",
+        "Fare management system featuring diverse rider types, including high-reward VIPs, alongside progressive difficulty scaling.",
+        "Directed the project as Producer, managing the development pipeline and ensuring the seamless integration of culturally authentic environments, localized obstacles, and the vehicle collection system.",
+        "Developed the game's backend infrastructure"
+      ],
+      "mediaUrls": [
+        "assets/media/collect-the-fare_CTF_Android_Store_1.png",
+        "assets/media/collect-the-fare_CTF_Android_Store_2.png",
+        "assets/media/collect-the-fare_CTF_Android_Store_3.png",
+        "assets/media/collect-the-fare_CTF_Android_Store_4.png"
+      ],
+      "availability": [
+        {
+          "store": "google_play",
+          "url": "https://play.google.com/store/apps/details?id=com.DimensionsGamesStudio.CollectTheFare"
+        },
+        {
+          "store": "app_store",
+          "url": "https://apps.apple.com/us/app/collect-the-fare/id6772713194"
+        }
+      ]
+    },
+    {
+      "id": "badir",
+      "title": "Badir",
+      "description": "AI-Powered Smart City Reporting App",
+      "type": "Mobile",
+      "role": "Project Manager",
+      "tech": [
+        "Flutter",
+        "AI",
+        "Geo Clustering"
+      ],
+      "award": "Crown Prince Award",
+      "highlights": [
+        "Winner of the prestigious Crown Prince Award for the Best Government Service Application.",
+        "Directed the end-to-end development of a mobile civic infrastructure platform featuring AI validation and geographic clustering for issue reporting.",
+        "Authored comprehensive Business Requirements Documents (BRD) and mitigation plans for local municipal adoption while delegating tasks across a dedicated technical team."
+      ],
+      "mediaUrls": [
+        "assets/media/badir_login_page.png",
+        "assets/media/badir_AddTitle.jpg",
+        "assets/media/badir_Report_explore_1_.png",
+        "assets/media/badir_PinLocation.jpg",
+        "assets/media/badir_ReportCreatedSuccessfully.jpg",
+        "assets/media/badir_Statues2.jpg"
+      ],
+      "availability": []
+    },
+    {
+      "id": "daleel",
+      "title": "Daleel",
+      "description": "AI-Powered Special Needs Support App",
+      "type": "Mobile",
+      "role": "Project Manager & Lead Programmer",
+      "tech": [
+        "Flutter",
+        "Firebase",
+        "On-device AI"
+      ],
+      "award": "NTP Winner",
+      "highlights": [
+        "Winner at the National Technology Parade (NTP).",
+        "Functioned as Lead Programmer and Project Manager for a 6-person cross-functional team, architecting an offline-capable AI support system running locally on mobile devices.",
+        "Engineered the core business logic using Flutter, Dart, and Firebase, seamlessly integrating complex frontend interfaces with robust backend architectures."
+      ],
+      "mediaUrls": [
+        "assets/media/daleel_SignInScreen.png",
+        "assets/media/daleel_RequesterHomeScreen.png",
+        "assets/media/daleel_FilterDialog.png",
+        "assets/media/daleel_VolunteerProfile.png",
+        "assets/media/daleel_GoogleMapsScreen.png",
+        "assets/media/daleel_ManageAppointmentCancelDialog.png",
+        "assets/media/daleel_ManageAppointmentScreenPageFive.png",
+        "assets/media/daleel_ManageAppointmentScreenPageFour.png",
+        "assets/media/daleel_ManageAppointmentScreenPageThree.png",
+        "assets/media/daleel_RequesterCameraSelectionScreen.png",
+        "assets/media/daleel_RequesterDrawer.png",
+        "assets/media/daleel_VolunteerCalenderScreen.png",
+        "assets/media/daleel_VolunteerHomeScreen.png"
+      ],
+      "availability": []
+    },
+    {
+      "id": "light_click",
+      "title": "Light Click",
+      "description": "Casual and fun point-and-click game",
+      "type": "Game",
+      "role": "Developer",
+      "tech": [
+        "Unity",
+        "C#"
+      ],
+      "highlights": [
+        "Developed a fast-paced, point-and-click casual game explicitly designed to test and challenge player reaction times."
+      ],
+      "mediaUrls": [
+        "assets/media/light_click_XSdmSR.png",
+        "assets/media/light_click_XVJYrR.png",
+        "assets/media/light_click_ZIbhCn.png"
+      ],
+      "availability": [
+        {
+          "store": "itch_io",
+          "url": "https://kaddumi.itch.io/light-click"
+        }
+      ]
+    },
+    {
+      "id": "chicken_attack",
+      "title": "Chicken Attack",
+      "description": "Go on an adventure to hunt chickens.",
+      "type": "Game",
+      "role": "Developer",
+      "tech": [
+        "Unity",
+        "Multiplayer Co-op"
+      ],
+      "highlights": [
+        "Supports both online cooperative gameplay and single-player sessions",
+        "Implemented the core survival loop, including the hostile farmer AI that actively tracks and eliminates players to add tension to the hunt."
+      ],
+      "mediaUrls": [
+        "assets/media/chicken_attack_6hWpOI.png",
+        "assets/media/chicken_attack_v40GYo.png",
+        "assets/media/chicken_attack_zfDNpB.png"
+      ],
+      "availability": [
+        {
+          "store": "itch_io",
+          "url": "https://kaddumi.itch.io/chicken-attack"
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Leadership & Delivery",
+      "skills": [
+        "Project Management",
+        "Agile / Scrum",
+        "Cross-Functional Team Leadership",
+        "BRD & GDD Authoring",
+        "Jira",
+        "Notion",
+        "Miro"
+      ]
+    },
+    {
+      "name": "Engineering",
+      "skills": [
+        "C#",
+        "Dart",
+        "Python",
+        "Flutter",
+        "Firebase",
+        "Git & GitHub"
+      ]
+    },
+    {
+      "name": "Game Production",
+      "skills": [
+        "Unity (3D / 2D)",
+        "Netcode for GameObjects (NGO)",
+        "WebGL",
+        "Game & Economy Design"
+      ]
+    },
+    {
+      "name": "Architecture & AI",
+      "skills": [
+        "Clean Architecture",
+        "SOLID Principles",
+        "OOP",
+        "AI / LLM Integration"
+      ]
+    }
+  ],
+  "clients": [
+    {
+      "name": "Aramco",
+      "logoUrl": "assets/media/client_aramco_saudi_aramco_logo-51804142.png",
+      "url": ""
+    },
+    {
+      "name": "King Abdullah Fund for Development",
+      "logoUrl": "assets/media/client_king_abdullah_fund_for_development_kafdlogo6147.png",
+      "url": ""
+    },
+    {
+      "name": "JIACC",
+      "logoUrl": "assets/media/client_jiacc_logo_new-10-3954389872.jpg",
+      "url": ""
+    },
+    {
+      "name": "National Technology Parade",
+      "logoUrl": "assets/media/client_national_technology_parade_NTP-Logo_-_Copy.jpg",
+      "url": ""
+    },
+    {
+      "name": "Crown Prince Foundation",
+      "logoUrl": "assets/media/client_crown_prince_foundation_OIP-4024097446.jpg",
+      "url": ""
+    },
+    {
+      "name": "Al-Hussein Bin Talal University",
+      "logoUrl": "assets/media/client_al_hussein_bin_talal_university_AHUlogo-3898180071.png",
+      "url": ""
+    },
+    {
+      "name": "ChickMania Entertainment",
+      "logoUrl": "assets/media/client_chickmania_entertainment_chickmania-logo_l1200-3994290713.jpg",
+      "url": ""
+    },
+    {
+      "name": "S3I",
+      "logoUrl": "",
+      "url": ""
+    },
+    {
+      "name": "Vyltic",
+      "logoUrl": "assets/media/client_vyltic_1762668829477-1504032348.jpg",
+      "url": ""
+    },
+    {
+      "name": "The Jordan Gaming Lab",
+      "logoUrl": "assets/media/client_the_jordan_gaming_lab_86-862811_jordan-gaming-lab-gaming-lab-842082162.jpg",
+      "url": ""
+    },
+    {
+      "name": "Manzel Technologies",
+      "logoUrl": "assets/media/client_manzel_technologies_manzel_technologies_logo-1205388841.jpg",
+      "url": ""
+    },
+    {
+      "name": "Dimensions Games Studio",
+      "logoUrl": "assets/media/client_dimensions_games_studio_media-3315785726.png",
+      "url": ""
+    },
+    {
+      "name": "MODEE",
+      "logoUrl": "assets/media/client_modee_MODEE_logo-2406159053.jpg",
+      "url": ""
+    },
+    {
+      "name": "Endless",
+      "logoUrl": "assets/media/client_endless_EndlessOS-956321299.png",
+      "url": ""
+    }
+  ],
+  "awards": [
+    {
+      "title": "The Crown Prince Award",
+      "description": "Recognized for developing an innovate application that enhances government services.",
+      "imageUrl": ""
+    },
+    {
+      "title": "King Abdullah Fund for Development (KAFD)",
+      "description": "Received funding for my game, Wood Reaper, as one of the selected beneficiaries of KAFD's financing initiative for video game developers.",
+      "imageUrl": ""
+    },
+    {
+      "title": "Jordanian Integrity and Anti-Corruption Commission (JIACC)",
+      "description": "Recognized for developing the game Khalf Al-Abwab on International Youth Day.",
+      "imageUrl": ""
+    },
+    {
+      "title": "Academic Excellence Award",
+      "description": "Awarded for being one of the top students at AHU.",
+      "imageUrl": ""
+    },
+    {
+      "title": "National Technology Parade",
+      "description": "Recognized for developing an innovate application that support people with special needs.",
+      "imageUrl": ""
+    }
+  ]
+}
