@@ -5,7 +5,7 @@
       "title": "Aramco KT",
       "description": "Enterprise Knowledge Transfer Simulation",
       "type": "Simulation",
-      "role": "Developer & Architect",
+      "role": "Lead Developer",
       "tech": [
         "Unity",
         "C#",
@@ -29,7 +29,7 @@
       "title": "Slash or Pass",
       "description": "Competitive Multiplayer Game",
       "type": "Game",
-      "role": "Game Developer",
+      "role": "Game Developer & Game Designer",
       "tech": [
         "Unity",
         "Netcode (NGO)",
@@ -91,7 +91,7 @@
       "title": "Khalf Al-Abwab",
       "description": "Hackathon Winning Project",
       "type": "Game",
-      "role": "Developer",
+      "role": "Game Developer",
       "tech": [
         "Unity",
         "C#"
@@ -116,7 +116,7 @@
       "title": "Wood Reaper",
       "description": "Chop, sell, upgrade! Satisfying gameplay, stunning visuals!",
       "type": "Game",
-      "role": "Solo Developer & Producer",
+      "role": "Developer & Producer",
       "tech": [
         "Unity",
         "C#"
@@ -242,6 +242,40 @@
       "availability": []
     },
     {
+      "id": "match-it",
+      "title": "Match it",
+      "description": "Fast-paced 2D reaction game that blends shape-shifting mechanics with a global cultural tour. Players race against the clock to collect matching shapes and instantly transform, navigating six distinct cultural biomes brought to life with clean, vibrant vector art.",
+      "type": "Game",
+      "role": "Backend Developer",
+      "tech": [
+        "Unity",
+        "Backend"
+      ],
+      "award": "",
+      "highlights": [
+        "Built the end-to-end Firebase infrastructure",
+        "Engineered comprehensive ad tracking and custom event telemetry to accurately monitor player retention, ad conversion, and monetization metrics."
+      ],
+      "mediaUrls": [
+        "assets/media/match-it_MatchIt_1.png",
+        "assets/media/match-it_MatchIt_2.png",
+        "assets/media/match-it_MatchIt_3.png",
+        "assets/media/match-it_MatchIt_4.png",
+        "assets/media/match-it_MatchIt_5.png",
+        "assets/media/match-it_MatchIt_6.png"
+      ],
+      "availability": [
+        {
+          "store": "google_play",
+          "url": "https://play.google.com/store/apps/details?id=com.DimensionsGameStudi.shapeshifter"
+        },
+        {
+          "store": "app_store",
+          "url": "https://apps.apple.com/us/app/match-it-shape-matching-game/id6738886219"
+        }
+      ]
+    },
+    {
       "id": "light_click",
       "title": "Light Click",
       "description": "Casual and fun point-and-click game",
@@ -289,34 +323,6 @@
         {
           "store": "itch_io",
           "url": "https://kaddumi.itch.io/chicken-attack"
-        }
-      ]
-    },
-    {
-      "id": "match-it",
-      "title": "Match it",
-      "description": "",
-      "type": "Game",
-      "role": "Backend Developer",
-      "tech": [],
-      "award": "",
-      "highlights": [],
-      "mediaUrls": [
-        "assets/media/match-it_MatchIt_1.png",
-        "assets/media/match-it_MatchIt_2.png",
-        "assets/media/match-it_MatchIt_3.png",
-        "assets/media/match-it_MatchIt_4.png",
-        "assets/media/match-it_MatchIt_5.png",
-        "assets/media/match-it_MatchIt_6.png"
-      ],
-      "availability": [
-        {
-          "store": "google_play",
-          "url": ""
-        },
-        {
-          "store": "app_store",
-          "url": ""
         }
       ]
     }
