@@ -242,6 +242,40 @@
       "availability": []
     },
     {
+      "id": "fajjah-Servival",
+      "title": "Fajjah: Survivor Game",
+      "description": "An action-adventure Roguelike survival game",
+      "type": "Game",
+      "role": "Backend Developer",
+      "tech": [
+        "Unity",
+        "Backend"
+      ],
+      "award": "",
+      "highlights": [
+        "Built a system to track player behavior, resource collection, and survival metrics, providing actionable data for game balancing.",
+        "Delivered highly performant and reliable backend infrastructure across target mobile devices."
+      ],
+      "mediaUrls": [
+        "assets/media/fajjah-Servival_Fajjah_1.png",
+        "assets/media/fajjah-Servival_Fajjah_2.png",
+        "assets/media/fajjah-Servival_Fajjah_3.png",
+        "assets/media/fajjah-Servival_Fajjah_4.png",
+        "assets/media/fajjah-Servival_Fajjah_5.png",
+        "assets/media/fajjah-Servival_Fajjah_6.png"
+      ],
+      "availability": [
+        {
+          "store": "google_play",
+          "url": "https://play.google.com/store/apps/details?id=com.DIminsionsGameStudio.Kanader"
+        },
+        {
+          "store": "app_store",
+          "url": "https://apps.apple.com/jo/app/fajjah-survivor-game/id6739248287"
+        }
+      ]
+    },
+    {
       "id": "match-it",
       "title": "Match it",
       "description": "Fast-paced 2D reaction game that blends shape-shifting mechanics with a global cultural tour. Players race against the clock to collect matching shapes and instantly transform, navigating six distinct cultural biomes brought to life with clean, vibrant vector art.",
