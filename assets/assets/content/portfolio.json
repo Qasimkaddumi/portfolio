@@ -359,6 +359,48 @@
           "url": "https://kaddumi.itch.io/chicken-attack"
         }
       ]
+    },
+    {
+      "id": "vyltic",
+      "title": "Vyltic",
+      "description": "The ultimate padel companion, play, connect, and compete",
+      "type": "Mobile",
+      "role": "Flutter Developer",
+      "tech": [
+        "Dart",
+        "Flutter",
+        "Android",
+        "IOS"
+      ],
+      "award": "",
+      "highlights": [
+        "Performance Optimization: Accelerated data processing and application load times by 90%.",
+        "Architecture Modernization: Refactored the application into a feature-based architecture, applying design patterns and SOLID principles.",
+        "UI/UX Overhaul: Executed comprehensive visual enhancements, including integrating backend-driven dynamic UI components.",
+        "Data Security: Resolved critical vulnerabilities to safeguard sensitive user credentials and tokenized credit card data.",
+        "Secure Payments: Designed and implemented a robust, end-to-end payment processing system."
+      ],
+      "mediaUrls": [
+        "assets/media/vyltic_Screenshot_1785406314.png",
+        "assets/media/vyltic_Screenshot_1785406327.png",
+        "assets/media/vyltic_Screenshot_1785406347.png",
+        "assets/media/vyltic_Screenshot_1785406351.png",
+        "assets/media/vyltic_Screenshot_1785406355.png",
+        "assets/media/vyltic_Screenshot_1785406361.png",
+        "assets/media/vyltic_Screenshot_1785406412.png",
+        "assets/media/vyltic_Screenshot_1785406489.png",
+        "assets/media/vyltic_Screenshot_1785406494.png"
+      ],
+      "availability": [
+        {
+          "store": "google_play",
+          "url": "https://play.google.com/store/apps/details?id=com.vyltic.app&hl=en-US"
+        },
+        {
+          "store": "app_store",
+          "url": "https://apps.apple.com/sb/app/vyltic/id6746169360"
+        }
+      ]
     }
   ],
   "skills": [
